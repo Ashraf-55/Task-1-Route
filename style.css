@@ -1,0 +1,188 @@
+/* ========== Body ========== */
+body {
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+
+/* ========== Part 1: Header ========== */
+.part-1 {
+    background-color: #1d4f7c;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.part-1 h1 {
+    color: white;
+}
+
+.part-1 p {
+    color: #cccccc;
+}
+
+.part-1 a {
+    background-color: #2a5f8f;
+    color: #ffffff;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+
+/* ========== Part 2: About Me ========== */
+.part-2 {
+    background-color: #ffffff;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.part-2 h2 {
+    color: #1d4f7c;
+    text-align: left;
+}
+
+.content {
+    text-align: left;
+}
+
+.content img {
+    display: inline-block;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+.content div {
+    display: inline-block;
+    width: 60%;
+    margin-left: 20px;
+}
+
+.content span {
+    color: #1d4f7c;
+}
+
+.content a {
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+
+/* ========== Part 3: My Skills ========== */
+.part-3 {
+    background-color: #ffffff;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.part-3 h2 {
+    color: #1d4f7c;
+}
+
+.skill {
+    display: inline-block;
+    width: 18%;
+    margin: 10px;
+    padding: 10px;
+    background-color: #1d4f7c;
+    color: white;
+    border-radius: 5px;
+}
+
+
+/* ========== Part 4: Experience ========== */
+.part-4 {
+    background-color: #ffffff;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.part-4 h2 {
+    color: #1d4f7c;
+}
+
+.job {
+    background-color: #f8f9fa;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #007bff;
+}
+
+.job img {
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.job div {
+    display: inline-block;
+    width: 70%;
+    margin-left: 20px;
+}
+
+.job span {
+    color: #1d4f7c;
+}
+
+
+/* ========== Part 5: Contact Me ========== */
+.part-5 {
+    background-color: #1d4f7c;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.part-5 h2 {
+    color: white;
+}
+
+.part-5 p {
+    color: white;
+}
+
+.part-5 a {
+    background-color: #2a5f8f;
+    color: #ffffff;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+
+/* ========== Part 6: Footer ========== */
+.part-6 {
+    background-color: #041a3a;
+    width: 70%;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.part-6 p {
+    color: white;
+    text-align: center;
+}
+
+.part-6 span {
+    color: #6cb8ff;
+}
